@@ -1,70 +1,122 @@
-# Getting Started with Create React App
+# Magic Search
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Magic Search is a fantasy-themed memory matching game built with React. Flip two cards at a time, find every matching pair, and track the number of turns used.
+
+## Features
+
+- 12-card board with 6 matching pairs
+- Randomized card layout for every new game
+- Turn counter
+- Match detection with matched cards left face-up
+- Temporary card-disable behavior while two cards are being compared
+- New Game button
+- Responsive four-column card grid
+
+## Gameplay
+
+1. Start a game or choose **New Game** to shuffle the cards.
+2. Select a card to reveal its image.
+3. Select a second card:
+   - Matching cards remain revealed.
+   - Non-matching cards flip back after a short delay.
+4. Match all six pairs to finish the game.
+5. The turn counter increases after each two-card attempt.
+
+## Technology
+
+- React 18
+- React DOM 18
+- Create React App
+- JavaScript
+- CSS
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/Omoniyiv/Memory_game.git
+cd Memory_game
+npm install
+```
+
+### Run Locally
+
+```bash
+npm start
+```
+
+Open `http://localhost:3000` in a browser. The development server reloads the page when source files change.
 
 ## Available Scripts
 
-In the project directory, you can run:
-
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Runs the app in development mode.
 
 ### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Starts the Create React App test runner in watch mode.
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Creates an optimized production build in the `build` directory.
 
 ### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Removes the Create React App build configuration. This is irreversible and is normally not needed.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Project Structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```text
+Memory_game/
+├── public/
+│   └── img/                 # Card images and card cover
+├── src/
+│   ├── App.js               # Game state and matching logic
+│   ├── App.css              # Main layout styles
+│   ├── SingleCard.js        # Individual card component
+│   ├── SingleCard.css       # Card flip styles
+│   ├── index.js             # React entry point
+│   └── index.css            # Global styles
+├── package.json
+└── package-lock.json
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Customization
 
-## Learn More
+To change the card set, update `cardImages` in `src/App.js` and place the matching image files in `public/img/`.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The card grid, colors, typography, and flip animation can be changed in:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- `src/App.css`
+- `src/SingleCard.css`
+- `src/index.css`
 
-### Code Splitting
+## Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Contributions are welcome.
 
-### Analyzing the Bundle Size
+1. Fork the repository.
+2. Create a feature branch:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+   ```bash
+   git checkout -b feature/your-feature
+   ```
 
-### Making a Progressive Web App
+3. Commit your changes:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+   ```bash
+   git commit -m "Add your feature"
+   ```
 
-### Advanced Configuration
+4. Push the branch and open a pull request.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Author
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+[Omoniyiv](https://github.com/Omoniyiv)
